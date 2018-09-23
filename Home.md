@@ -27,3 +27,4 @@ DESCRIPTION
               display i more lines, (or another screenful if no argument is given)
                                                                                                          
        ^D     display 11 more lines (a ``scroll'').  If i is given, then the scroll size is set to i.
+![](https://user-images.githubusercontent.com/43514966/45930183-53f0b780-bf7a-11e8-970c-5addc9a6031c.jpg)
